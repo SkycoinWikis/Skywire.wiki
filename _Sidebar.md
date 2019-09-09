@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**SKYWIRE**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**SKYWIRE**](./)
 
 ***
 **Mainnet**\
