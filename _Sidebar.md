@@ -19,7 +19,8 @@
 [Skyminer](../../Skyminer/wiki)\
 [Antennas](../../Antennas/wiki)
 ***
-**Testnet**
+**Testnet**\
+[Rules](./testnet-rules)
 ***
 **Apps**
 ***
