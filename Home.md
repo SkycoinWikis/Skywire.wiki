@@ -5,7 +5,10 @@
 
 Skywire is a decentralized and private network. Skywire separates the data and control plane of the network and assigns the tasks of network coordination and administration to dedicated services, while the nodes follow the rules that were created by the control plane and execute them.
 
+<details>
+<summary>Adoption Plan</summary>
 ![Adoption Plan](https://www.skywire.news/wp-content/uploads/2019/01/2018-10-15-19.48.18-1160x560.jpg)
+</details>
 
 ## Table of Contents
 * Mainnet
