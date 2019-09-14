@@ -25,7 +25,7 @@ Skywire is a decentralized and private network. Skywire separates the data and c
 * Apps
 * [Social Networks](#social-networks)
 
-<a id="social-networks"> <img  src="https://raw.githubusercontent.com/4rchim3d3s/cx/develop/documentation/images/wiki/banners/social-networks.png" alt="Social Networks"> </a>
+<a id="social-networks"> <img  src="../../Images/blob/master/headers/social-networks.png?raw=true" alt="Social Networks"> </a>
 
 ### Telegram
 
