@@ -17,7 +17,8 @@
 ***
 **Hardware**\
 [Skyminer](../../Skyminer/wiki)\
-[Antennas](../../Antennas/wiki)
+[Antennas](../../Antennas/wiki)\
+Connect with Desktop PC
 ***
 **Testnet**\
 [Rules](./testnet-rules)
