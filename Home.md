@@ -7,6 +7,7 @@ Skywire is a decentralized and private network. Skywire separates the data and c
 
 <details>
 <summary>Adoption Plan</summary>
+
 ![Adoption Plan](https://www.skywire.news/wp-content/uploads/2019/01/2018-10-15-19.48.18-1160x560.jpg)
 </details>
 
