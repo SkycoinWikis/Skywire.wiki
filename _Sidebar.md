@@ -22,6 +22,8 @@
 **Testnet**\
 [Rules](./testnet-rules)
 ***
+[**SkywireDiscorvery**](http://discovery.skycoin.com:8001/)
+***
 **Apps**
 ***
 [**Social Networks**](./#social-networks)
