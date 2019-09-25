@@ -18,8 +18,11 @@
 **Hardware**\
 [Skyminer](../../Skyminer/wiki)\
 [Antennas](../../Antennas/wiki)\
-Connect with Desktop PC
 ***
+**Desktop Node**
+Windows
+macOS
+Linux
 **Testnet**\
 [Rules](./testnet-rules)
 ***
