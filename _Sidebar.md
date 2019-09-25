@@ -17,12 +17,13 @@
 ***
 **Hardware**\
 [Skyminer](../../Skyminer/wiki)\
-[Antennas](../../Antennas/wiki)\
+[Antennas](../../Antennas/wiki)
 ***
-**Desktop Node**
-Windows
-macOS
+**Desktop Node**\
+[Windows](./node-windows)\
+macOS\
 Linux
+***
 **Testnet**\
 [Rules](./testnet-rules)
 ***
