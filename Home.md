@@ -11,25 +11,6 @@ Skywire is a decentralized and private network. Skywire separates the data and c
 ![Adoption Plan](https://www.skywire.news/wp-content/uploads/2019/01/2018-10-15-19.48.18-1160x560.jpg)
 </details>
 
-## Table of Contents
-* Mainnet
-  + [Architecture](./Architecture)
-  + [Node](./Node)
-  + [Transports](./Transports)
-  + [Messaging System](./Messaging-System)
-  + [Packets](./Packets)
-  + [Transport Discovery](./Transport-Discovery)
-  + [Route Finder](./Route-Finder)
-  + [Setup Node](./Setup-Node)
-  + [Application API documentation](./App-API)
-  + [Service API documentation](./Service-API)
-  + [Glossary](./Skywire-Glossary)
-  + [Mainnet Migration](./Mainnet-Migration)
-* Testnet
-* Apps
-* [Social Networks](#social-networks)
-
-
 <a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>
 
 ### Telegram
