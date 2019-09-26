@@ -21,7 +21,7 @@
 ***
 **Desktop Node**\
 [Windows](./node-windows)\
-macOS\
+[macOS](./node-macos)\
 Linux
 ***
 **Testnet**\
