@@ -1,6 +1,17 @@
 [**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**SKYWIRE**](./)
 
 ***
+**Hardware**\
+[Skyminer](../../Skyminer/wiki)\
+[Antennas](../../Antennas/wiki)
+***
+**Desktop Node**\
+[Windows](./node-windows)\
+[macOS](./node-macos)\
+Linux
+***
+[**SkywireDiscovery**](http://discovery.skycoin.com:8001/)
+***
 **Mainnet**\
 [Architecture](./architecture)\
 [Node](./node)\
@@ -15,19 +26,8 @@
 [Glossary](./glossary)\
 [Mainnet Migration](./mainnet-migration)
 ***
-**Hardware**\
-[Skyminer](../../Skyminer/wiki)\
-[Antennas](../../Antennas/wiki)
-***
-**Desktop Node**\
-[Windows](./node-windows)\
-[macOS](./node-macos)\
-Linux
-***
 **Testnet**\
 [Rules](./testnet-rules)
-***
-[**SkywireDiscovery**](http://discovery.skycoin.com:8001/)
 ***
 **Apps**
 ***
