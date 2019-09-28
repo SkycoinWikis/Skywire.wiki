@@ -7,11 +7,11 @@
 ***
 **Install Skywire**\
 *Desktop*\
-[Windows](./node-windows)\
-[macOS](./node-macos)\
-Linux\
+&nbsp;&nbsp;[Windows](./node-windows)\
+&nbsp;&nbsp;[macOS](./node-macos)\
+&nbsp;&nbsp;Linux\
 *Single Board Computer*\
-Rasperry Pi
+&nbsp;&nbsp;Rasperry Pi
 ***
 [**SkywireDiscovery**](http://discovery.skycoin.com:8001/)
 ***
