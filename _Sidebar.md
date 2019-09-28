@@ -12,7 +12,6 @@
 Linux\
 *Single Board Computer*\
 Rasperry Pi
-
 ***
 [**SkywireDiscovery**](http://discovery.skycoin.com:8001/)
 ***
