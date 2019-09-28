@@ -5,10 +5,14 @@
 [Skyminer](../../Skyminer/wiki)\
 [Antennas](../../Antennas/wiki)
 ***
-**Desktop Node**\
+**Install Skywire**\
+*Desktop*\
 [Windows](./node-windows)\
 [macOS](./node-macos)\
-Linux
+Linux\
+*Single Board Computer*\
+Rasperry Pi
+
 ***
 [**SkywireDiscovery**](http://discovery.skycoin.com:8001/)
 ***
