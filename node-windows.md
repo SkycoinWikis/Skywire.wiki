@@ -7,11 +7,11 @@
 
 ## Preparations
 
-### GO
-1. First make sure you have got **GO** installed. If not follow these <link> instructions
+#### 1. GO
+First make sure you have got **GO** installed. If not follow these <link> instructions
 
-### GIT
-2. To download and install skywire we need **git**. So make sure you have it installed. If not follow these <link> instructions
+#### 2. GIT
+To download and install skywire we need **git**. So make sure you have it installed. If not follow these <link> instructions
 
 ## Skywire
 
@@ -37,7 +37,8 @@ go install ./...
 
 To use Skywire you have to open 2 git bash windows: one for the **manager** and one for the **node**
 
-1. Open 2 git bash windows and type in the following commands:\
+1. Open 2 git bash windows and type in the following commands:
+
 **Window 1**
 ```bash
 cd $GOPATH/bin
