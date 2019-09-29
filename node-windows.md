@@ -11,7 +11,7 @@
 First make sure you have got **GO** installed. If not follow [this](../../CX/wiki/Installation-go) instruction.
 
 #### 2. GIT
-To download and install skywire we need **git**. So make sure you have it installed. If not follow this <link> instruction.
+To download and install skywire we need **git**. So make sure you have it installed. If not get it from https://git-scm.com/downloads
 
 ## Skywire
 
