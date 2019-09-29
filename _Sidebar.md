@@ -15,7 +15,7 @@
 ***
 **Skywire Discovery**\
 [**Testnet**](http://testnet.skywire.skycoin.com:8001/)\
-**Mainnet**
+Mainnet
 ***
 **Mainnet**\
 [Architecture](./architecture)\
