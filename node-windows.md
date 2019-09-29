@@ -8,7 +8,7 @@
 ## Preparations
 
 #### 1. GO
-First make sure you have got **GO** installed. If not follow these <link> instructions
+First make sure you have got **GO** installed. If not follow [these](../../CX/wiki/Installation-go) instructions
 
 #### 2. GIT
 To download and install skywire we need **git**. So make sure you have it installed. If not follow these <link> instructions
