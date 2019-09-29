@@ -13,7 +13,8 @@
 *Single Board Computer*\
 &nbsp;&nbsp;Rasperry Pi
 ***
-[**SkywireDiscovery**](http://discovery.skycoin.com:8001/)
+[**Skywire Testnet Discovery**](http://testnet.skywire.skycoin.com:8001/)
+**Skywire Mainnet Discovery**
 ***
 **Mainnet**\
 [Architecture](./architecture)\
