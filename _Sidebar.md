@@ -11,7 +11,9 @@
 &nbsp;&nbsp;[macOS](./node-macos)\
 &nbsp;&nbsp;Linux\
 *Single Board Computer*\
-&nbsp;&nbsp;Rasperry Pi
+&nbsp;&nbsp;Rasperry Pi\
+&nbsp;&nbsp;Orange Pi\
+&nbsp;&nbsp;Ubuntu Server
 ***
 **Discovery**\
 [**Testnet**](http://testnet.skywire.skycoin.com:8001/)\
