@@ -13,6 +13,7 @@
 *Single Board Computer*\
 &nbsp;&nbsp;Rasperry Pi\
 &nbsp;&nbsp;Orange Pi\
+*Others*\
 &nbsp;&nbsp;Ubuntu Server
 ***
 **Discovery**\
