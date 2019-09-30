@@ -3,7 +3,7 @@
 
 # Skywire node on Windows
 
-> [Source](https://skywug.net/forum/Thread-Skywire-node-on-Windows)
+> Source: https://skywug.net/forum/Thread-Skywire-node-on-Windows
 
 ## Preparations
 
