@@ -39,13 +39,13 @@ To use Skywire you have to open 2 git bash windows: one for the **manager** and 
 
 1. Open 2 git bash windows and type in the following commands:
 
-**Window 1**
+**Window 1 - Manager**
 ```bash
 cd $GOPATH/bin
 skywire-manager.exe -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/skywire-manager-src/dist
 ```
 
-**Window 2**
+**Window 2 - Node**
 ```bash
 cd $GOPATH/bin
 skywire-node.exe -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address     testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243  -address :5000 -web-  port :6001
