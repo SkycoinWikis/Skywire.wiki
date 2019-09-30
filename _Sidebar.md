@@ -11,7 +11,7 @@
 &nbsp;&nbsp;[macOS](./node-macos)\
 &nbsp;&nbsp;Linux\
 *Single Board Computer*\
-&nbsp;&nbsp;Rasperry Pi\
+&nbsp;&nbsp;[Rasperry Pi](./node-raspi)\
 &nbsp;&nbsp;Orange Pi\
 *Others*\
 &nbsp;&nbsp;Ubuntu Server
