@@ -1,10 +1,6 @@
 [**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**SKYWIRE**](./)
 
 ***
-**Hardware**\
-[Skyminer](../../Skyminer/wiki)\
-[Antennas](../../Antennas/wiki)
-***
 **Install Skywire**\
 *Desktop*\
 &nbsp;&nbsp;[Windows](./node-windows)\
@@ -19,6 +15,10 @@
 **Discovery**\
 [**Testnet**](http://testnet.skywire.skycoin.com:8001/)\
 Mainnet
+***
+**Hardware**\
+[Skyminer](../../Skyminer/wiki)\
+[Antennas](../../Antennas/wiki)
 ***
 **Mainnet**\
 [Architecture](./architecture)\
