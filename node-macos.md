@@ -10,8 +10,8 @@
 #### 1. GO
 First make sure you have got **GO** installed and set up your **Environment Variables**. If not follow [this](../../CX/wiki/Installation-go) instruction.
 
-#### 2. HOMEBREW
-To download and install skywire we need **Homebrew**. You can download it by pressing <kbd>&#8984;</kbd> + <kbd>Space</kbd> and typing in `Terminal` to start Terminal, then typing in the following commands:
+#### 2. HOMEBREW, NODE.JS and GIT
+To download and install skywire we need **Homebrew, node.js and git**. You can download and install them by pressing <kbd>&#8984;</kbd> + <kbd>Space</kbd> and typing in `Terminal` to start Terminal, then typing in the following commands:
 
 ```bash
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)”
