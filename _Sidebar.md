@@ -15,7 +15,7 @@
 &nbsp;&nbsp;[Skybian](https://github.com/skycoin/skybian)
 ***
 **Discovery**\
-[**Testnet**](http://testnet.skywire.skycoin.com:8001/)\
+[Testnet](http://testnet.skywire.skycoin.com:8001/)\
 Mainnet
 ***
 **Hardware**\
