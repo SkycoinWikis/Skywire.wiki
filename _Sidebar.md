@@ -14,7 +14,7 @@
 
 *Skywire OS*\
 &nbsp;&nbsp;[Skyflash](./skyflash)\
-&nbsp;&nbsp;Skybian
+&nbsp;&nbsp;[Skybian](https://github.com/skycoin/skybian)
 ***
 **Discovery**\
 [**Testnet**](http://testnet.skywire.skycoin.com:8001/)\
