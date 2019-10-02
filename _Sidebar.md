@@ -8,7 +8,7 @@
 &nbsp;&nbsp;Linux\
 *Single Board Computer*\
 &nbsp;&nbsp;[Rasperry Pi](./node-raspi)\
-&nbsp;&nbsp;Orange Pi Prime\
+&nbsp;&nbsp;Orange Pi Prime
 
 *Skywire OS*\
 &nbsp;&nbsp;[Skyflash](./skyflash)\
