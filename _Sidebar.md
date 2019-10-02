@@ -9,8 +9,6 @@
 *Single Board Computer*\
 &nbsp;&nbsp;[Rasperry Pi](./node-raspi)\
 &nbsp;&nbsp;Orange Pi Prime\
-*Others*\
-&nbsp;&nbsp;Ubuntu Server
 
 *Skywire OS*\
 &nbsp;&nbsp;[Skyflash](./skyflash)\
