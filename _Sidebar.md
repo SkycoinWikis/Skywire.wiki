@@ -12,8 +12,8 @@
 *Others*\
 &nbsp;&nbsp;Ubuntu Server
 
-*Skyminer OS*\
-&nbsp;&nbsp;Skyflash\
+*Skywire OS*\
+&nbsp;&nbsp;[Skyflash](./skyflash)\
 &nbsp;&nbsp;Skybian
 ***
 **Discovery**\
