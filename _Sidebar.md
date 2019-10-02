@@ -11,6 +11,10 @@
 &nbsp;&nbsp;Orange Pi\
 *Others*\
 &nbsp;&nbsp;Ubuntu Server
+
+*Skyminer OS*\
+&nbsp;&nbsp;Skyflash\
+&nbsp;&nbsp;Skybian
 ***
 **Discovery**\
 [**Testnet**](http://testnet.skywire.skycoin.com:8001/)\
