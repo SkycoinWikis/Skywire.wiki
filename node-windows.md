@@ -69,7 +69,7 @@ Note that they only work when **git** is installed.
 
 # Skywire Manager Start
 cd $GOPATH/bin
-skywire-manager.exe -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/skywire-manager &
+skywire-manager.exe -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/skywire-manager-src/dist &
 
 # Skywire Node Start
 skywire-node.exe -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243  -address :5000 -web-port :6001 &
