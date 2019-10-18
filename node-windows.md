@@ -48,7 +48,7 @@ skywire-manager.exe -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/sky
 **Window 2 - Node**
 ```bash
 cd $GOPATH/bin
-skywire-node.exe -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web- port :6001
+skywire-node.exe -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web-port :6001
 ```
 
 2. Now launch your browser and navigate to http://127.0.0.1:8000
