@@ -39,6 +39,7 @@ Mainnet
 **Testnet**\
 [Rules](./testnet-rules)
 ***
-**Apps**
+**Tools**\
+[Wing-Commander](https://github.com/BigOokie/skywire-wing-commander)
 ***
 [**Social Networks**](./#social-networks)
