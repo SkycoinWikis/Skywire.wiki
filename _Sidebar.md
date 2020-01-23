@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**SKYWIRE**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki/software) » [**SKYWIRE**](./)
 ***
 [**Github-Repository**](https://github.com/SkycoinProject/skywire-mainnet)
 ***
@@ -13,7 +13,7 @@
 
 *Skywire OS*\
 &nbsp;&nbsp;[Skyflash](./skyflash)\
-&nbsp;&nbsp;[Skybian](https://github.com/skycoin/skybian)
+&nbsp;&nbsp;[Skybian](https://github.com/SkycoinProject/skybian)
 ***
 **Discovery**\
 [Testnet](http://testnet.skywire.skycoin.com:8001/)\
