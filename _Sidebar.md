@@ -43,6 +43,6 @@ Mainnet
 [Rules](./testnet-rules)
 ***
 **Tools**\
-[Wing-Commander](https://github.com/BigOokie/skywire-wing-commander)
+[Wing-Commander](https://github.com/BigOokie/skywire-wing-commander/wiki)
 ***
 [**Social Networks**](./#social-networks)
