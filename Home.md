@@ -5,6 +5,8 @@
 
 Skywire is a decentralized and private network. Skywire separates the data and control plane of the network and assigns the tasks of network coordination and administration to dedicated services, while the nodes follow the rules that were created by the control plane and execute them.
 
+[YouTube: What is the Skywire Decentralized Internet? A Skywire Primer](https://youtu.be/wG9Q3xzSPdI)
+
 <details>
 <summary>Adoption Plan</summary>
 
