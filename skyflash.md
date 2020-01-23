@@ -33,9 +33,9 @@ The following article guides you through the process of using Skyflash to instal
 
 ## Installation & Upgrade
 
-Skyflash is a standalone app (often called a "portable app"). To install it, you simply download the app and run it. The latest version can be found under [releases](https://github.com/skycoin/skyflash/releases). Make sure to download the correct version for your operating system!
+Skyflash is a standalone app (often called a "portable app"). To install it, you simply download the app and run it. The latest version can be found under [releases](https://github.com/SkycoinProject/skyflash/releases). Make sure to download the correct version for your operating system!
 
-Updating is as simple as deleting the old downloaded release and getting the new one from the [release page](https://github.com/skycoin/skyflash/releases).
+Updating is as simple as deleting the old downloaded release and getting the new one from the [release page](https://github.com/SkycoinProject/skyflash/releases).
 <div align="center">
 </div>
 
@@ -45,7 +45,7 @@ Please extract the downloaded file and then mark it as executable by right-click
 #### Windows Users
 You do not have to mark the downloaded file as executable. Simply execute the `.exe` by clicking on it and Skyflash will start. Please go to the [Windows 10 Issues](#windows-10-issues) section in case Windows Defender blocks the execution.
 
-*Installation instructions can also be found in the [Skyflash readme.md](https://github.com/skycoin/skyflash/blob/master/README.md)*
+*Installation instructions can also be found in the [Skyflash readme.md](https://github.com/SkycoinProject/skyflash/blob/master/README.md)*
 
 # Workflow
 
@@ -53,7 +53,7 @@ Skyflash will perform the following tasks for you:
 
 1. Select and verify a Skybian base image, either from a local file or downloading a copy from the internet.
 2. Setting your particular network configuration (default settings are for official Skyminers).
-3. Build the images for a manager and as many nodes you need (make sure that you comply with the [Skywire Testnet Rules](https://github.com/skycoin/skywire/blob/master/testnet_rules.md))
+3. Build the images for a manager and as many nodes you need (make sure that you comply with the [Skywire Testnet Rules](https://github.com/SkycoinProject/skywire/blob/master/testnet_rules.md))
 4. [Optionally] Burn the images to micro SD Cards to insert into your Orange Pi Prime SBC. You may use other flashing software to flash the configured images.
 
 
@@ -81,7 +81,7 @@ Selecting this option will download the Skybian base image for you.
 
 This is the alternative option if the download option is not the best choice for you because the above mentioned speed/stability issues in your internet connection.
 
-Please relocate to a place with a steady and fast internet connection and use whatever device you have (cellphone, tablet, laptop, etc.) to download the latest Skybian base image. Visit the [Skybian release page](https://github.com/skycoin/skybian/releases/) and download the latest available release file (it's the big file ending on .tar.xz) into a directory of your choice.
+Please relocate to a place with a steady and fast internet connection and use whatever device you have (cellphone, tablet, laptop, etc.) to download the latest Skybian base image. Visit the [Skybian release page](https://github.com/SkycoinProject/skybian/releases/) and download the latest available release file (it's the big file ending on .tar.xz) into a directory of your choice.
 
 ### Extract & Verify
 
@@ -221,7 +221,7 @@ The status bar at the bottom of the Skyflash window display the writing speed on
 
 Flashing one Skybian image may take about 2 to 6 minutes.
 
-Once the flashing procedure is done, please proceed with the [installation guide](https://github.com/SkycoinPro/skywire-services-whitelist/wiki/Skyminer-Skywire-Installation-Guide#installation-using-skyflash-and-skybian).
+Once the flashing procedure is done, please proceed with the [installation guide](https://github.com/SkycoinProject/skywire-services-whitelist/wiki/Skyminer-Skywire-Installation-Guide#installation-using-skyflash-and-skybian).
 
 ***
 
