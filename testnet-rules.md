@@ -3,7 +3,7 @@
 > TODO update links
 
 # Skywire Testnet Rules
-<div align="center"><em> Disclaimer: All information about the rules in this post can be found on various posts on our <a href="https://www.skycoin.net/blog/">https://www.skycoin.net/blog/</a> or on our <a href="https://medium.com/@Skycoinproject">medium</a>.<br>
+<div align="center"><em> Disclaimer: All information about the rules in this post can be found on various posts on our <a href="https://www.skycoin.com/blog/">https://www.skycoin.com/blog/</a> or on our <a href="https://medium.com/@Skycoinproject">medium</a>.<br>
 The rewards in this post are subject to change. Updates in this post will be followed by a notification via the <a href="https://t.me/SkywirePSA">official Skywire PSA channel</a> on telegram.</em>
 </div>
 
@@ -24,9 +24,9 @@ This article represents the central source of information for the ongoing Skywir
 
 * Read this information thoroughly and ask in the [Skywire](https://t.me/skywire) telegram channel if some things appear to not be covered. 
 * Please join [SkywirePSA](https://t.me/SkywirePSA) as well to get structured public service announcements (PSA) about the Skywire project & testnet.
-* In case you bought an official Skyminer in the [Skycoin hardware store] (https://store.skycoin.net/) please read [the Official Skyminer Guide](../../skyminer/wiki/setup-guide) if you haven't done that already. 
+* In case you bought an official Skyminer in the [Skycoin hardware store] (https://store.skycoin.com/) please read [the Official Skyminer Guide](../../skyminer/wiki/setup-guide) if you haven't done that already. 
 * Participants will contacted at the beginning of every month via the so called *Skywire testnet status update emails* including details of their last month's Skywire testnet participation.
-* You can contact support at store.skycoin.net/pages/support
+* You can contact support at store.skycoin.com/pages/support
 
 ***
 
@@ -43,7 +43,7 @@ Based on this central rule, each whitelisted person is eligible for receiving re
 
 * one DIY miner with up to 8 (eight) nodes
 
-<div align="center"><b>You must use the <a href="https://whitelist.skycoin.net">Skywire Whitelisting System (.net)</a> to keep your submitted data up to date</b>
+<div align="center"><b>You must use the <a href="https://whitelist.skycoin.com">Skywire Whitelisting System (.net)</a> to keep your submitted data up to date</b>
 <br><em> Read<a href="../../skyminer/wiki/whitelisting"> the Skywire whitelisting system user guide</a> to familiarize yourself with the new system.</em></div>
 <br>
 Different locations are required due to the fact that we want to spread out the meshnet and not create built-up areas. This prevents paying people to simply run single board computers (SBC) and to require them to provide a service to the network.
@@ -69,9 +69,9 @@ Different locations are required due to the fact that we want to spread out the 
 
 There are two different reward categories for official miners:
 * official Skyminers first & second batch - **not sold through** the hardware store 
-* official Skyminers new batches - **sold through** the [hardware store] (https://store.skycoin.net)
+* official Skyminers new batches - **sold through** the [hardware store] (https://store.skycoin.com)
 
-<em>Faulty orange pi prime's/routers of official Skyminers will be rewarded regardless of your uptime until you receive a replacement. If the replacement doesn't arrive in time for you to make the uptime requirement because it arrived on short notice or not on the schedule at all you will be rewarded as well. Since we are taking care of this manually you are requested to contact one of our team members on Telegram (@Paperstream @asxtree) or at store.skycoin.net/pages/support</em>
+<em>Faulty orange pi prime's/routers of official Skyminers will be rewarded regardless of your uptime until you receive a replacement. If the replacement doesn't arrive in time for you to make the uptime requirement because it arrived on short notice or not on the schedule at all you will be rewarded as well. Since we are taking care of this manually you are requested to contact one of our team members on Telegram (@Paperstream @asxtree) or at store.skycoin.com/pages/support</em>
 
 <h4>Official Skyminers -  First & Second Batch</h4>
 <div align="center"><em><u>We are currently revising the reward strucure for our early supporters. Details of the rewards going forward will be announced very soon. </u></em></div><br/>
@@ -98,7 +98,7 @@ Fixed Skycoin payments per month = USD Miner Price / 24 = $83.30 USD.</strong></
 <br/>
 <div align="center"><i>Your fixed Skycoin payments are dependent on your the uptime of your nodes. All of your 8 nodes must meet the uptime requirement for you to receive the full $83.30 USD, it is therefore <strong>superimportant to keep your nodes online.</strong></i></div>
 <br>
-<em>Faulty orange pi prime's/routers of official Skyminers will be rewarded regardless of your uptime until you receive a replacement. If the replacement doesn't arrive in time for you to make the uptime requirement because it arrived on short notice or not on the schedule at all you will be rewarded as well. Since we are taking care of this manually you are requested to contact one of our team members on Telegram (@Paperstream @asxtree) or at store.skycoin.net/pages/support</em>
+<em>Faulty orange pi prime's/routers of official Skyminers will be rewarded regardless of your uptime until you receive a replacement. If the replacement doesn't arrive in time for you to make the uptime requirement because it arrived on short notice or not on the schedule at all you will be rewarded as well. Since we are taking care of this manually you are requested to contact one of our team members on Telegram (@Paperstream @asxtree) or at store.skycoin.com/pages/support</em>
 
 Summary:
 * You are eligible to receive 24 fixed Skycoin payments ($83.30 USD)
@@ -137,7 +137,7 @@ Rewards are being paid on a node by node basis. The total amount of rewards is l
 <div align="center"><b>Each node must have at least 75% uptime during the month to be eligible for rewards.</b></div> 
 
 As of now, you are provided with two tools to check whether or not you're online and generating uptime:
-* The [discovery website] (http://discovery.skycoin.net:8001/)
+* The [discovery website] (http://discovery.skycoin.com:8001/)
 * The [Skywire whitelisting system] (https://whitelist.skycoin.net)
    - along with the [Skywire whitelisting system user guide](../../skyminer/wiki/whitelisting)
 
@@ -295,14 +295,14 @@ The following hardware is accepted in the Skywire testnet:
 
 ## Whitelist
 
-<div align="center">Whitelist applications must be submitted using the <a href="https://whitelist.skycoin.net">Skywire Whitelisting System (.net)</a>.<br> 
+<div align="center">Whitelist applications must be submitted using the <a href="https://whitelist.skycoin.com">Skywire Whitelisting System (.com)</a>.<br> 
 All necessary steps to get up and running are described in  <a href="../../skyminer/wiki/whitelisting">this guide</a></div>
 
 
 <div align="center">
      <p>
           <em>
-               The previously submitted data using skycoin.net/whitelist was imported into the new system & accounts were created for you. Check your emails for an invite link to assign your own password and follow the instructions in the email & the guide referenced above. <br> Make sure to double check your data and adjust it if necessary.
+               The previously submitted data using skycoin.com/whitelist was imported into the new system & accounts were created for you. Check your emails for an invite link to assign your own password and follow the instructions in the email & the guide referenced above. <br> Make sure to double check your data and adjust it if necessary.
           </em>
      </p>
 </div>
@@ -312,7 +312,7 @@ All necessary steps to get up and running are described in  <a href="../../skymi
 - Whitelist applications are being updated every couple days (up to a week in exceptions).
     
 #### View & change your data
-    - Login to the [Skywire Whitelisting System] (https://whitelist.skycoin.net) to:
+    - Login to the [Skywire Whitelisting System] (https://whitelist.skycoin.com) to:
           - review your current application state
           - view your whitelisted miners 
           - adjust public keys if necessary
@@ -323,11 +323,11 @@ All necessary steps to get up and running are described in  <a href="../../skymi
 
 ### Facts
 
-<div align="center"><b>You must use the <a href="https://whitelist.skycoin.net">Skywire Whitelisting System (.net)</a> to keep your submitted data up to date</b>
+<div align="center"><b>You must use the <a href="https://whitelist.skycoin.com">Skywire Whitelisting System (.com)</a> to keep your submitted data up to date</b>
 <br><em> Read<a href="../../skyminer/wiki/whitelisting"> this guide</a> to familiarize yourself with the new system.</em></div>
 <br>
 
-* Keep your account data up to date using the [Skywire Whitelisting System] (https://whitelist.skycoin.net)
+* Keep your account data up to date using the [Skywire Whitelisting System] (https://whitelist.skycoin.com)
      - Update Skycoin Wallet Address
      - Update public keys if it's necessary (you're still advised to [backup your public keys](../../skyminer/wiki/backup-public-keys))
      - Add more boards and include new pictures to receive the verification of an admin
