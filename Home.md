@@ -2,7 +2,6 @@
 [**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » **SKYWIRE**
 
 # Skywire
-### Mainnet
 [![Build Status develop][build-status-branch-develop]][build-status-url-develop]
 [![GitHub release][github-release-image]][github-release-url]
 [![last-release-date][release-date-image]][releases-url]\
