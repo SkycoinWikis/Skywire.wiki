@@ -19,11 +19,11 @@
 &nbsp;&nbsp;[Skyflash](./skyflash)\
 &nbsp;&nbsp;[Skybian](https://github.com/SkycoinProject/skybian)
 ***
-**Discovery**\
-[Testnet](http://testnet.skywire.skycoin.com:8001/)\
-[Testnet - Skyfleet Discovery](https://stats.skycoin.si/discovery/index.xhtml)\
-[Testnet - Skyfleet Discovery 2](https://skywire-node.bchain.ovh/)\
-Mainnet
+**Discovery**
+<!--[Testnet](http://testnet.skywire.skycoin.com:8001/)\-->
+<!--[Testnet - Skyfleet Discovery](https://stats.skycoin.si/discovery/index.xhtml)\-->
+<!--[Testnet - Skyfleet Discovery 2](https://skywire-node.bchain.ovh/)\-->
+[Mainnet Visor Uptime Tracker](https://uptime-tracker.skywire.skycoin.com/visors)
 ***
 **Hardware**\
 [Skyminer](../../Skyminer/wiki)\
