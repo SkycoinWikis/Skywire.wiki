@@ -23,7 +23,8 @@
 <!--[Testnet](http://testnet.skywire.skycoin.com:8001/)\-->
 <!--[Testnet - Skyfleet Discovery](https://stats.skycoin.si/discovery/index.xhtml)\-->
 <!--[Testnet - Skyfleet Discovery 2](https://skywire-node.bchain.ovh/)\-->
-[Mainnet Visor Uptime Tracker](https://uptime-tracker.skywire.skycoin.com/visors)
+[Official Mainnet Visor Uptime Tracker](https://uptime-tracker.skywire.skycoin.com/visors)\
+[Skycoin.si Discovery](https://stats.skycoin.si/visors/)
 ***
 **Hardware**\
 [Skyminer](../../Skyminer/wiki)\
