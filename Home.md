@@ -14,7 +14,7 @@ It is time to leave ISPs as a relic of the past. Customers routinely have their 
 Skywire is an incentivized meshnet and darknet which runs on a dedicated hardware backbone of official Skyminers containing proprietary technologies and DIY Skyminers made of consumer-grade hardware which can be bought off the shelf from around the globe at widely affordable rates. Skywire acts as a truly secure VPN and SOCKS5 proxy which can also connect to the legacy Internet. It circumvents the corrupt ISPs, telecoms, and government services which spy upon our internet traffic to sell our data to each other or worse. The meshnet of Skyminers allows users Skywire to financially profit by transmitting one another's encrypted traffic data in exchange for $SCH Coin Hours. Selling your unused bandwidth acts as a new form of passive income. Skywire is also the first bandwidth market in history. It is additionally hardware agnostic so users can profit from running it on any system with the computational capability of doing so.
 Skywire is the new Internet. It is making online life safer, faster, and more profitable for users than ever before.
 
-[YouTube: What is the Skywire Decentralized Internet? A Skywire Primer](https://youtu.be/wG9Q3xzSPdI)
+:arrow_forward: [YouTube: What is the Skywire Decentralized Internet? A Skywire Primer](https://youtu.be/wG9Q3xzSPdI)
 
 ![Adoption Plan](../../Images/blob/master/skywire-adoption-plan.jpg?raw=true)
 
