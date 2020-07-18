@@ -21,7 +21,7 @@
 ***
 **Discovery**\
 Offical\
-&nbsp;&nbsp;[Official Visor Uptime Tracker](https://uptime-tracker.skywire.skycoin.com/visors)
+&nbsp;&nbsp;[Official Visor Uptime Tracker](https://uptime-tracker.skywire.skycoin.com/uptimes)
 
 Skyfleet\
 &nbsp;&nbsp;[Skycoin.si ](https://stats.skycoin.si/visors/)\
