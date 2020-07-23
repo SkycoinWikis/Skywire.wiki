@@ -5,9 +5,9 @@
 
 > needs update see https://github.com/SkycoinProject/skywire-mainnet/wiki
 
-<-- Source: https://skywug.net/forum/Thread-Skywire-node-on-Windows -->
+<!-- Source: https://skywug.net/forum/Thread-Skywire-node-on-Windows
 
-<-- ## Preparations -->
+## Preparations
 
 #### 1. GO
 First make sure you have got **GO** installed and set up your **Environment Variables**. If not follow [this](../../CX/wiki/Installation-go) instruction.
