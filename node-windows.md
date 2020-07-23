@@ -3,9 +3,11 @@
 
 # Skywire node on Windows
 
-> Source: https://skywug.net/forum/Thread-Skywire-node-on-Windows
+> needs update see https://github.com/SkycoinProject/skywire-mainnet/wiki
 
-## Preparations
+<-- > Source: https://skywug.net/forum/Thread-Skywire-node-on-Windows-->
+
+<--## Preparations
 
 #### 1. GO
 First make sure you have got **GO** installed and set up your **Environment Variables**. If not follow [this](../../CX/wiki/Installation-go) instruction.
@@ -91,3 +93,4 @@ kill -9 $managerpid
 export nodepid=`ps |grep node |gawk '{ print $1 }'`
 kill -9 $nodepid
 ```
+-->
