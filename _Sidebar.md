@@ -56,7 +56,7 @@ Android\
 ***
 [**Social Networks**](./#social-networks)
 ***
-![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/Skywire)
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/Skywire/wiki)
 
 [build-status-branch-develop]: https://travis-ci.com/SkycoinProject/skywire-mainnet.svg?branch=develop
 [build-status-url-develop]: https://travis-ci.com/SkycoinProject/skywire-mainnet
