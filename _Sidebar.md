@@ -45,9 +45,9 @@ Skyfleet\
 [Glossary](./glossary)\
 [Mainnet Migration](./mainnet-migration)
 ***
-**Testnet**\
+<!--**Testnet**\
 [Rules](./testnet-rules)
-***
+***-->
 **Tools**\
 [Wing-Commander](https://github.com/BigOokie/skywire-wing-commander/wiki)
 
