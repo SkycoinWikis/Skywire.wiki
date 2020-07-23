@@ -3,7 +3,9 @@
 
 # Skywire node on macOS
 
-> Source: https://skywug.net/forum/Thread-How-to-set-up-Skywire-on-a-Mac)
+> needs update see https://github.com/SkycoinProject/skywire-mainnet/wiki
+
+<!-- Source: https://skywug.net/forum/Thread-How-to-set-up-Skywire-on-a-Mac)
 
 ## Preparations
 
@@ -54,3 +56,4 @@ cd $GOPATH/bin
 2. Now launch your browser and navigate to http://127.0.0.1:8000
 
 3. Change the default password (1234) to a new password of your choice.
+-->
