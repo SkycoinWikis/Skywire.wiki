@@ -49,10 +49,11 @@ Skyfleet\
 [Rules](./testnet-rules)
 ***-->
 **Tools**\
-[Wing-Commander](https://github.com/BigOokie/skywire-wing-commander/wiki)
-
-Android\
-&nbsp;&nbsp;[SkyMonitor](https://play.google.com/store/apps/details?id=com.skymonitor&hl=en_US)
+[Wing-Commander](https://github.com/BigOokie/skywire-wing-commander/wiki)\
+[Skywire Node Monitor](https://skyminer.imdo.co/help.php)
+<!--
+Android Apps\
+&nbsp;&nbsp;[SkyMonitor](https://play.google.com/store/apps/details?id=com.skymonitor&hl=en_US)-->
 ***
 [**Social Networks**](./#social-networks)
 ***
