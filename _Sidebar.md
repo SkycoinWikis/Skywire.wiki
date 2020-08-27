@@ -1,7 +1,7 @@
 ![Skycoin-Logo](../../Images/blob/master/Skycoin-Cloud-BB-Horizontal.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki/software) » [**SKYWIRE**](./)
 ***
-[**Github-Repository-Mainnet**](https://github.com/SkycoinProject/skywire-mainnet)\
+[**Github-Repository-Mainnet**](https://github.com/skycoin/skywire)\
 [![Build Status develop][build-status-branch-develop]][build-status-url-develop]\
 [![GitHub release][github-release-image]][github-release-url]\
 [![last-release-date][release-date-image]][releases-url]
@@ -59,9 +59,9 @@ Android Apps\
 ***
 ![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/Skywire/wiki)
 
-[build-status-branch-develop]: https://travis-ci.com/SkycoinProject/skywire-mainnet.svg?branch=develop
-[build-status-url-develop]: https://travis-ci.com/SkycoinProject/skywire-mainnet
-[github-release-image]: https://img.shields.io/github/release/SkycoinProject/skywire-mainnet.svg?style=flat-square
-[github-release-url]: https://github.com/SkycoinProject/skywire-mainnet/releases/latest
-[release-date-image]: https://img.shields.io/github/release-date/SkycoinProject/skywire-mainnet.svg?style=flat-square
-[releases-url]: https://github.com/SkycoinProject/skywire-mainnet/releases
+[build-status-branch-develop]: https://travis-ci.com/skycoin/skywire.svg?branch=develop
+[build-status-url-develop]: https://travis-ci.com/skycoin/skywire
+[github-release-image]: https://img.shields.io/github/release/skycoin/skywire.svg?style=flat-square
+[github-release-url]: https://github.com/skycoin/skywire/releases/latest
+[release-date-image]: https://img.shields.io/github/release-date/skycoin/skywire.svg?style=flat-square
+[releases-url]: https://github.com/skycoin/skywire/releases
