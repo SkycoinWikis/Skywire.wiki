@@ -31,15 +31,15 @@ Skywire is the new Internet. It is making online life safer, faster, and more pr
 * [Skywire NYC](https://t.me/SkywireNYC)
 
 <!-- Mainnet -->
-[build-status-branch-develop]: https://travis-ci.com/SkycoinProject/skywire-mainnet.svg?branch=develop
-[build-status-url-develop]: https://travis-ci.com/SkycoinProject/skywire-mainnet
-[github-release-image]: https://img.shields.io/github/release/SkycoinProject/skywire-mainnet.svg?style=flat-square
-[github-release-url]: https://github.com/SkycoinProject/skywire-mainnet/releases/latest
-[release-date-image]: https://img.shields.io/github/release-date/SkycoinProject/skywire-mainnet.svg?style=flat-square
-[releases-url]: https://github.com/SkycoinProject/skywire-mainnet/releases
+[build-status-branch-develop]: https://travis-ci.com/skycoin/skywire.svg?branch=develop
+[build-status-url-develop]: https://travis-ci.com/skycoin/skywire
+[github-release-image]: https://img.shields.io/github/release/skycoin/skywire.svg?style=flat-square
+[github-release-url]: https://github.com/skycoin/skywire/releases/latest
+[release-date-image]: https://img.shields.io/github/release-date/skycoin/skywire.svg?style=flat-square
+[releases-url]: https://github.com/skycoin/skywire/releases
 
-[contributor-count-image]: https://img.shields.io/github/contributors/SkycoinProject/skywire-mainnet.svg?style=social
-[contributor-count-url]: https://github.com/SkycoinProject/skywire-mainnet/graphs/contributors
-[commit-activity-one-year-image]: https://img.shields.io/github/commit-activity/y/SkycoinProject/skywire-mainnet.svg?style=social
-[commit-last-image]: https://img.shields.io/github/last-commit/SkycoinProject/skywire-mainnet.svg?style=social
-[commit-last-url]: https://github.com/SkycoinProject/skywire-mainnet/graphs/commit-activity?branch=develop
+[contributor-count-image]: https://img.shields.io/github/contributors/skycoin/skywire.svg?style=social
+[contributor-count-url]: https://github.com/skycoin/skywire/graphs/contributors
+[commit-activity-one-year-image]: https://img.shields.io/github/commit-activity/y/skycoin/skywire.svg?style=social
+[commit-last-image]: https://img.shields.io/github/last-commit/skycoin/skywire.svg?style=social
+[commit-last-url]: https://github.com/skycoin/skywire/graphs/commit-activity?branch=develop
