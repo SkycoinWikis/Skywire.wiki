@@ -19,7 +19,9 @@
 &nbsp;&nbsp;[Skyflash](./skyflash)\
 &nbsp;&nbsp;[Skybian](https://github.com/SkycoinProject/skybian)
 
-*Docker*\
+*Skyfleet Tools*\
+&nbsp;*Docker*\
+&nbsp;*Packages*
 ***
 **Discovery**\
 Offical\
